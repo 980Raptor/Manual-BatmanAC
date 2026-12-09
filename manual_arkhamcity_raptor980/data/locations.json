@@ -448,7 +448,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "01"
     },
     {
@@ -457,7 +457,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "02"
     },
     {
@@ -466,7 +466,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "03"
     },
     {
@@ -475,7 +475,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "04"
     },
     {
@@ -484,7 +484,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "05"
     },
     {
@@ -493,7 +493,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "06"
     },
     {
@@ -502,7 +502,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked| AND |The Bowery Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |The Bowery Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "07"
     },
     {
@@ -511,7 +511,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "08"
     },
     {
@@ -520,7 +520,7 @@
       "category": [
         "A.R. Training"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "09"
     },
     {
@@ -780,7 +780,7 @@
       "sort-key": "06"
     },
     {
-      "name": "Trophy 1-7 (TB: SE Rooftop)",
+      "name": "Trophy 1-7 (TB: SE Rooftop Switch in Vent)",
       "region": "TB",
       "category": [
         "The Bowery Riddler",
@@ -880,7 +880,7 @@
       "sort-key": "16"
     },
     {
-      "name": "Trophy 3-1 (TB: SW Alleyway)",
+      "name": "Trophy 3-1 (TB: SW Alleyway 2 Switches)",
       "region": "TB",
       "category": [
         "The Bowery Riddler",
@@ -940,7 +940,7 @@
       "sort-key": "22"
     },
     {
-      "name": "Trophy 3-7 (TB: SE Hotel Rooftop)",
+      "name": "Trophy 3-7 (TB: SE Rooftop 3 Pressure Plates)",
       "region": "TB",
       "category": [
         "The Bowery Riddler",
@@ -970,7 +970,7 @@
       "sort-key": "25"
     },
     {
-      "name": "Trophy 4-2 (TB: N Slide)",
+      "name": "Trophy 4-2 (TB: N Rooftop Slide)",
       "region": "TB",
       "category": [
         "The Bowery Riddler",
@@ -1050,7 +1050,7 @@
       "sort-key": "33"
     },
     {
-      "name": "Trophy 5-2 (TB: N Rooftop)",
+      "name": "Trophy 5-2 (TB: N Rooftop Batclaw)",
       "region": "TB",
       "category": [
         "The Bowery Riddler",
@@ -3130,7 +3130,7 @@
       "sort-key": "40"
     },
     {
-      "name": "Riddle 3-1 (ID: N Top of Chimney Question Mark)",
+      "name": "Riddle 3-1 (ID: N Top of Chimney QM)",
       "region": "SM",
       "category": [
         "Industrial District Riddler",
@@ -3510,7 +3510,7 @@
       "sort-key": "26"
     },
     {
-      "name": "Riddle 2 (Subway: Inside Subway car Question Mark)",
+      "name": "Riddle 2 (Subway: Inside Subway car QM)",
       "region": "PostMus",
       "category": [
         "Subway Riddler",
@@ -3880,7 +3880,7 @@
       "sort-key": "29"
     },
     {
-      "name": "Riddle 5-1 (SM: Cooling Tunnel D Question Mark)",
+      "name": "Riddle 5-1 (SM: Cooling Tunnel D QM)",
       "region": "SM2",
       "category": [
         "Steel Mill Riddler",
@@ -4220,7 +4220,7 @@
       "sort-key": "27"
     },
     {
-      "name": "Riddle 4-1 (Museum: Torture Chamber Question Mark)",
+      "name": "Riddle 4-1 (Museum: Torture Chamber QM)",
       "region": "Museum",
       "category": [
         "Museum Riddler",
@@ -4560,7 +4560,7 @@
       "sort-key": "25"
     },
     {
-      "name": "Riddle 1-1 (WC: Outside Wonder Tower Question Mark)",
+      "name": "Riddle 1-1 (WC: Outside Wonder Tower QM)",
       "region": "Tyger",
       "category": [
         "Wonder City Riddler",
@@ -4684,7 +4684,7 @@
       "category": [
         "Physical Challenges"
       ],
-      "requires": "",
+      "requires": "|Amusement Mile Unlocked|",
       "sort-key": "2"
     },
     {
@@ -4936,7 +4936,7 @@
       "category": [
         "Physical Challenges"
       ],
-      "requires": "|Industrial District Unlocked|",
+      "requires": "|Industrial District Unlocked| AND |Amusement Mile Unlocked|",
       "sort-key": "27"
     },
     {

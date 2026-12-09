@@ -31,11 +31,15 @@
     "requires": "|Industrial District Unlocked|"
   },
   "Court": {
-    "connects_to": [],
+    "connects_to": [
+      "AM"
+    ],
     "requires": "|Courthouse Key| AND |Park Row Unlocked|"
   },
   "Church": {
-    "connects_to": [],
+    "connects_to": [
+      "AM"
+    ],
     "requires": "|Courthouse Key| AND |Church Key| AND |Smoke Pellet| AND |Park Row Unlocked|"
   },
   "SM": {
