@@ -3,7 +3,14 @@
     "yaml_option": ["riddler_sanity"],
     "hidden": true
   },
+  "Hostages": {
+    "yaml_option": ["riddler_hostages"],
+    "hidden": true
+  },
   "Physical Challenges": {
-    "yaml_option": ["physical_challenges"],
+    "yaml_option": ["physical_challenges"]
+  },
+    "Breakables": {
+    "yaml_option": ["breakables"]
   }
 }

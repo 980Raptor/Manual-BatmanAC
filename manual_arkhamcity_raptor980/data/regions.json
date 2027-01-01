@@ -1,77 +1,132 @@
 {
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
   "Overworld": {
+    "starting": true,
     "connects_to": [],
     "requires": ""
   },
   "TB": {
+    "starting": true,
     "connects_to": [
       "PR"
     ],
-    "requires": "|The Bowery Unlocked|"
+    "requires": "|The Bowery Unlocked|",
+    "entrance_requires": {
+      "Manual": "{YamlCompare(starting_region == 0)} OR {YamlCompare(starting_region == 1)}"
+    }
   },
   "PR": {
+    "starting": true,
     "connects_to": [
       "TB",
-      "AM"
+      "AM",
+      "Court"
     ],
-    "requires": "|Park Row Unlocked|"
+    "requires": "|Park Row Unlocked|",
+    "entrance_requires": {
+      "Manual": "{YamlCompare(starting_region == 0)} OR {YamlCompare(starting_region == 2)}"
+    }
   },
   "AM": {
+    "starting": true,
     "connects_to": [
       "PR",
       "ID"
     ],
-    "requires": "|Amusement Mile Unlocked|"
+    "requires": "|Amusement Mile Unlocked|",
+    "entrance_requires": {
+      "Manual": "{YamlCompare(starting_region == 0)} OR {YamlCompare(starting_region == 3)}"
+    }
   },
   "ID": {
+    "starting": true,
     "connects_to": [
       "AM"
     ],
-    "requires": "|Industrial District Unlocked|"
+    "requires": "|Industrial District Unlocked|",
+    "entrance_requires": {
+      "Manual": "{YamlCompare(starting_region == 0)} OR {YamlCompare(starting_region == 4)}"
+    }
   },
   "Court": {
+    "starting": false,
     "connects_to": [
-      "AM"
+      "PR",
+      "Church"
     ],
-    "requires": "|Courthouse Key| AND |Park Row Unlocked|"
+    "requires": "|Courthouse Key|"
   },
   "Church": {
+    "starting": false,
     "connects_to": [
-      "AM"
+      "Court",
+      "SM"
     ],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Smoke Pellet| AND |Park Row Unlocked|"
+    "requires": "|Church Key| AND |Smoke Pellet|"
   },
   "SM": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang| AND |Remote Electrical Charge| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Amusement Mile Unlocked| AND |Industrial District Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "Church",
+      "GCPD"
+    ],
+    "requires": "|Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang| AND |Remote Electrical Charge| AND |Amusement Mile Unlocked| AND |Industrial District Unlocked|"
   },
   "GCPD": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Municipal Codes| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "SM",
+      "Museum"
+    ],
+    "requires": "|GCPD Key| AND |Cryptographic Sequencer| AND |Municipal Codes|"
   },
   "Museum": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "GCPD",
+      "PostMus"
+    ],
+    "requires": "|Progressive Batarang:2| AND |Museum Key| AND |Subway Station Key| AND |Disruptor| AND |The Bowery Unlocked|"
   },
   "PostMus": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "Museum",
+      "Wonder"
+    ],
+    "requires": "|Line Launcher|"
   },
   "Wonder": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher| AND |Wonder City Key| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "PostMus",
+      "Freeze"
+    ],
+    "requires": "|Wonder City Key|"
   },
   "Freeze": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher| AND |Wonder City Key| AND |Freeze Blast| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "Wonder",
+      "SM2",
+      "Tyger"
+    ],
+    "requires": "|Freeze Blast|"
   },
   "SM2": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher| AND |Wonder City Key| AND |Freeze Blast| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked| AND ((|TygerLogic| AND |Monarch Theater Key|) OR (({YamlDisabled(riddler_sanity)} OR (|Lvl Up - Line Launcher Tightrope| AND |Lvl Up - Cryptographic Range Amplifier|)) AND ({YamlDisabled(physical_challenges)} OR (|Lvl Up - Progressive Glide Attack:2| AND |Freeze Cluster Grenade| AND |Lvl Up - Batclaw Disarm| AND |Lvl Up - Disruptor - Firearm Jammer| AND |Lvl Up - Progressive Sonic Batarang:2|))))"
+    "starting": false,
+    "connects_to": [
+      "Freeze",
+      "Tyger"
+    ],
+    "requires": "((|TygerLogic| AND |Monarch Theater Key|) OR (({YamlDisabled(riddler_sanity)} OR (|Lvl Up - Line Launcher Tightrope| AND |Lvl Up - Cryptographic Range Amplifier|)) AND ({YamlDisabled(physical_challenges)} OR (|Lvl Up - Progressive Glide Attack:2| AND |Freeze Cluster Grenade| AND |Lvl Up - Batclaw Disarm| AND |Lvl Up - Disruptor - Firearm Jammer| AND |Lvl Up - Progressive Sonic Batarang:2|))))"
   },
   "Tyger": {
-    "connects_to": [],
-    "requires": "|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang:2| AND |Remote Electrical Charge| AND |GCPD Key| AND |Cryptographic Sequencer| AND |Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher| AND |Wonder City Key| AND |Freeze Blast| AND |Tyger Codes| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked| AND |Amusement Mile Unlocked| AND |The Bowery Unlocked|"
+    "starting": false,
+    "connects_to": [
+      "Freeze",
+      "SM2"
+    ],
+    "requires": "|Tyger Codes|"
   }
 }

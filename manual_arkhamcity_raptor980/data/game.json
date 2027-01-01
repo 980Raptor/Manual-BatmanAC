@@ -1,6 +1,6 @@
 {
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
-  "game": "ArkhamCity",
+  "game": "BatmanArkhamCity",
   "creator": "Raptor980",
   "filler_item_name": "Bats",
   "death_link": true,

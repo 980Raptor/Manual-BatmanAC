@@ -64,30 +64,30 @@
       "sort-key": "07"
     },
     {
-      "name": "Destroy Penguin's Jammer 1",
+      "name": "Destroy Penguin's Jammer (TB)",
       "region": "GCPD",
       "category": [
         "Main Story"
       ],
-      "requires": "|Museum Key|",
+      "requires": "|Museum Key| AND |The Bowery Unlocked|",
       "sort-key": "08"
     },
     {
-      "name": "Destroy Penguin's Jammer 2",
+      "name": "Destroy Penguin's Jammer (PR)",
       "region": "GCPD",
       "category": [
         "Main Story"
       ],
-      "requires": "|Museum Key|",
+      "requires": "|Museum Key| AND |The Bowery Unlocked|",
       "sort-key": "09"
     },
     {
-      "name": "Destroy Penguin's Jammer 3 (Subway)",
+      "name": "Destroy Penguin's Jammer (Subway)",
       "region": "GCPD",
       "category": [
         "Main Story"
       ],
-      "requires": "|Museum Key| AND |Subway Station Key|",
+      "requires": "|Museum Key| AND |The Bowery Unlocked| AND |Subway Station Key|",
       "sort-key": "10"
     },
     {
@@ -263,7 +263,7 @@
       "sort-key": "29"
     },
     {
-      "name": "Zsasz Call 1 (Introduction)",
+      "name": "Zsasz Introductory Call",
       "region": "PR",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -272,7 +272,7 @@
       "sort-key": "01"
     },
     {
-      "name": "Zsasz Call 2",
+      "name": "Zsasz Phone Race 1",
       "region": "Court",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -281,7 +281,7 @@
       "sort-key": "02"
     },
     {
-      "name": "Zsasz Call 3",
+      "name": "Zsasz Phone Race 2",
       "region": "Court",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -290,7 +290,7 @@
       "sort-key": "03"
     },
     {
-      "name": "Zsasz Call 4",
+      "name": "Zsasz Phone Race 3",
       "region": "SM",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -299,7 +299,7 @@
       "sort-key": "04"
     },
     {
-      "name": "Zsasz Call 5",
+      "name": "Zsasz Phone Race 4",
       "region": "SM",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -308,7 +308,7 @@
       "sort-key": "05"
     },
     {
-      "name": "Zsasz Call 6",
+      "name": "Zsasz Phone Race 5",
       "region": "PostMus",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -317,7 +317,7 @@
       "sort-key": "06"
     },
     {
-      "name": "Zsasz Call 7",
+      "name": "Zsasz Phone Race 6",
       "region": "PostMus",
       "category": [
         "Zsasz - Cold Call Killer"
@@ -664,7 +664,7 @@
       "region": "SM",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "02"
@@ -674,7 +674,7 @@
       "region": "SM",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "03"
@@ -684,7 +684,7 @@
       "region": "SM",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "04"
@@ -694,7 +694,7 @@
       "region": "PostMus",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "05"
@@ -704,7 +704,7 @@
       "region": "PostMus",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "06"
@@ -714,7 +714,7 @@
       "region": "SM2",
       "category": [
         "Riddler - Enigma Conundrum",
-        "Riddler"
+        "Hostages"
       ],
       "requires": "|Enigma Machine|",
       "sort-key": "07"
@@ -1429,7 +1429,7 @@
       "category": [
         "Breakables"
       ],
-      "requires": "",
+      "requires": "|Amusement Mile Unlocked|",
       "sort-key": "17"
     },
     {
@@ -1640,7 +1640,7 @@
       "sort-key": "40"
     },
     {
-      "name": "Trophy 1-1 (PR: W Wall Turret",
+      "name": "Trophy 1-1 (PR: W Wall Turret)",
       "region": "Museum",
       "category": [
         "Park Row Riddler",
@@ -1660,7 +1660,7 @@
       "sort-key": "02"
     },
     {
-      "name": "Trophy 1-3 (PR: NE Rooftop Switch",
+      "name": "Trophy 1-3 (PR: NE Rooftop Switch)",
       "region": "PR",
       "category": [
         "Park Row Riddler",
@@ -1880,7 +1880,7 @@
       "sort-key": "24"
     },
     {
-      "name": "Trophy 4-3 (PR NE 5 Sequential Switches)",
+      "name": "Trophy 4-3 (PR: NE 5 Sequential Switches)",
       "region": "PR",
       "category": [
         "Park Row Riddler",
@@ -1900,7 +1900,7 @@
       "sort-key": "26"
     },
     {
-      "name": "Trophy 4-5 (PR W Rooftop Pressure Plate)",
+      "name": "Trophy 4-5 (PR: W Rooftop Pressure Plate)",
       "region": "PR",
       "category": [
         "Park Row Riddler",
@@ -2106,7 +2106,7 @@
         "Park Row Riddler",
         "Riddler"
       ],
-      "requires": "|Enigma Machine|",
+      "requires": "|Enigma Machine| OR {YamlDisabled(riddler_hostages)}",
       "sort-key": "47"
     },
     {
@@ -2186,7 +2186,7 @@
         "Park Row Riddler",
         "Riddler"
       ],
-      "requires": "|Enigma Machine| AND |Mine Detonator|",
+      "requires": "(|Enigma Machine| OR {YamlDisabled(riddler_hostages)}) AND |Mine Detonator|",
       "sort-key": "55"
     },
     {
@@ -2216,7 +2216,7 @@
         "Amusement Mile Riddler",
         "Riddler"
       ],
-      "requires": "|Lvl Up - Line Launcher Tightrope|",
+      "requires": "|Lvl Up - Line Launcher Tightrope| OR {CanReachRegion(Freeze)}",
       "sort-key": "02"
     },
     {
@@ -2686,7 +2686,7 @@
         "Amusement Mile Riddler",
         "Riddler"
       ],
-      "requires": "",
+      "requires": "|Lvl Up - Line Launcher Tightrope| OR {CanReachRegion(Freeze)}",
       "sort-key": "49"
     },
     {
@@ -3636,7 +3636,7 @@
         "Steel Mill Riddler",
         "Riddler"
       ],
-      "requires": "|Lvl Up - Cryptographic Range Amplifier| OR (|Museum Key| AND |Subway Station Key| AND |Municipal Codes| AND |Disruptor| AND |Line Launcher|)",
+      "requires": "|Lvl Up - Cryptographic Range Amplifier| OR {CanReachRegion(PostMus)}",
       "sort-key": "05"
     },
     {
@@ -4676,7 +4676,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "1"
+      "sort-key": "01"
     },
     {
       "name": "Phys 1-2 (Glide 250+ meters)",
@@ -4685,7 +4685,7 @@
         "Physical Challenges"
       ],
       "requires": "|Amusement Mile Unlocked|",
-      "sort-key": "2"
+      "sort-key": "02"
     },
     {
       "name": "Phys 1-3 (Vertical Dive 50+ meters)",
@@ -4694,7 +4694,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "3"
+      "sort-key": "03"
     },
     {
       "name": "Phys 1-4 (5 Line Launches)",
@@ -4703,7 +4703,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "4"
+      "sort-key": "04"
     },
     {
       "name": "Phys 1-5 (Glide 30 meters above water)",
@@ -4711,8 +4711,8 @@
       "category": [
         "Physical Challenges"
       ],
-      "requires": "|Amusement Mile Unlocked| OR |Industrial District Unlocked|",
-      "sort-key": "5"
+      "requires": "{CanReachRegion(ID)} OR {CanReachRegion(AM)}",
+      "sort-key": "05"
     },
     {
       "name": "Phys 1-6 (20+ Combo)",
@@ -4721,7 +4721,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "6"
+      "sort-key": "06"
     },
     {
       "name": "Phys 1-7 (3 Quickfire Gadgets)",
@@ -4730,7 +4730,7 @@
         "Physical Challenges"
       ],
       "requires": "|Progressive Batarang| AND |Batclaw| AND |Explosive Gel|",
-      "sort-key": "7"
+      "sort-key": "07"
     },
     {
       "name": "Phys 1-8 (5 Variation Bonus)",
@@ -4739,7 +4739,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "8"
+      "sort-key": "08"
     },
     {
       "name": "Challenge Row 1 Complete (Phys)",
@@ -4757,7 +4757,7 @@
         "Physical Challenges"
       ],
       "requires": "",
-      "sort-key": "9"
+      "sort-key": "09"
     },
     {
       "name": "Phys 2-2 (Slide Trip 3 Enemies)",
@@ -4783,7 +4783,7 @@
       "category": [
         "Physical Challenges"
       ],
-      "requires": "|The Bowery Unlocked| OR (|Courthouse Key| AND |Church Key| AND |Steel Mill Key| AND |Batclaw| AND |Explosive Gel| AND |Progressive Batarang| AND |Remote Electrical Charge| AND |Smoke Pellet| AND |Park Row Unlocked| AND |Industrial District Unlocked|)",
+      "requires": "{CanReachRegion(TB)} OR {CanReachRegion(SM)}",
       "sort-key": "12"
     },
     {
@@ -5017,7 +5017,7 @@
       "category": [
         "Physical Challenges"
       ],
-      "requires": "|Lvl Up - Batclaw Disarm|",
+      "requires": "|Lvl Up - Batclaw Disarm| AND |Batclaw|",
       "sort-key": "35"
     },
     {

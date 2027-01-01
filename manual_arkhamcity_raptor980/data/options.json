@@ -25,7 +25,15 @@
         "riddler_sanity":{
             "type": "Toggle",
             "description": [
-                "Adds all Riddler Trophies to the Location Pool"
+                "Adds all Riddler Trophies, Riddles and CCTV Relays to the Location Pool"
+            ],
+            "default": false,
+            "group": "Game Options"
+        },
+        "breakables":{
+            "type": "Toggle",
+            "description": [
+                "Adds all breakables to the Location Pool (Tyger Cameras, Joker Balloons, Teeth, Harley Heads, Penguins, Demon Seals)"
             ],
             "default": false,
             "group": "Game Options"
@@ -38,10 +46,19 @@
             "default": false,
             "group": "Game Options"
         },
+        "riddler_hostages":{
+            "type": "Toggle",
+            "description": [
+                "Adds all of Riddler's Hostages to the Location Pool"
+            ],
+            "default": false,
+            "group": "Game Options"
+        },
         "starting_region":{
             "type": "Choice",
             "description": [
-                "EXPERIMENTAL: Let's you choose which area of the map to start in and be able to get checks in after suiting up. District Unlock items will be added to the pool."
+                "Let's you choose which area of the map to start in and be able to get checks in after suiting up. District Unlock items will be added to the pool.",
+                "Recommended to leave on ALL without Riddler and Physical Challenges enabled."
             ],
             "values": {
                 "All":0,
